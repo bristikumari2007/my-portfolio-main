@@ -1,110 +1,1010 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brishti | Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =====================================================================
+       SEO & Social Metadata
+       Update the canonical URL and og:url if your deployment domain changes.
+       ===================================================================== -->
+  <title>Brishti Kumari Pandit — B.Tech CSE (AI/ML) Student &amp; Aspiring Software Engineer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Brishti Kumari Pandit — First-year B.Tech Computer Science (AI/ML) student at Newton School of Technology, Bengaluru. Built with semantic HTML and CSS."
+  />
+  <meta name="author" content="Brishti Kumari Pandit" />
+  <meta name="theme-color" content="#07080a" />
+  <link rel="canonical" href="https://bristi-portfolio-two.vercel.app/" />
+
+  <!-- Open Graph metadata for rich link previews on LinkedIn, WhatsApp, etc. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Brishti Kumari Pandit — Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="First-year B.Tech CSE (AI/ML) student at Newton School of Technology. Building my way into the world of technology, one project at a time."
+  />
+  <meta property="og:url" content="https://bristi-portfolio-two.vercel.app/" />
+
+  <!-- Crisp inline SVG favicon (prevents 404 requests and stays sharp on Retina) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2307080a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='8' fill='none' stroke='%235ba4ff' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,system-ui,sans-serif' font-size='26' font-weight='700' letter-spacing='-1' fill='%23f4f6f9'%3EBK%3C/text%3E%3Ccircle cx='49' cy='46' r='3' fill='%235ba4ff'/%3E%3C/svg%3E"
+  />
+
+  <!-- Typography: Space Grotesk (editorial display), Inter (clean prose), JetBrains Mono (technical labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main stylesheet (Pure CSS — zero JavaScript required) -->
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Accessible skip link for keyboard and screen-reader users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <header>
-        <nav>
-            <h2>Brishti.</h2>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- Pure-CSS scroll progress hairline (progressively enhanced in modern browsers) -->
+  <div class="scroll-progress" aria-hidden="true"></div>
 
-    <section id="home" class="hero">
-        <div>
-            <h1>Hi, I'm Brishti Kumari</h1>
-            <h2>Computer Science Student | AI &amp; ML Enthusiast</h2>
-            <p>
-                I'm a first-year B.Tech student passionate about technology,
-                learning new skills, and exploring the world of Artificial
-                Intelligence and Machine Learning.
-            </p>
-            <a href="#contact" class="btn">Get in Touch</a>
-        </div>
-    </section>
+  <!-- Subtle fixed ambient lighting layer (obsidian + restrained ice/sapphire blue) -->
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-glow ambient-glow--top"></div>
+    <div class="ambient-glow ambient-glow--mid"></div>
+  </div>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am pursuing B.Tech in Computer Science Engineering with a
-            specialization in Artificial Intelligence and Machine Learning
-            at Newton School of Technology.
-        </p>
-        <p>
-            I enjoy learning programming, exploring technology, solving
-            problems, and working on projects that help me grow as a developer.
-        </p>
-    </section>
+  <!-- =====================================================================
+       NAVIGATION HEADER
+       Sticky translucent bar with desktop links and a pure-HTML <details>
+       mobile drawer (works without JavaScript and supports keyboard nav).
+       ===================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Brand Monogram -->
+      <a class="brand" href="#home" aria-label="Brishti Kumari Pandit — Back to top">
+        <span class="brand-mark" aria-hidden="true">BK<span class="brand-dot">.</span></span>
+        <span class="brand-name">Brishti Kumari Pandit</span>
+      </a>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skills-container">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Python</span>
-            <span>SQL</span>
-            <span>Git</span>
-            <span>GitHub</span>
-        </div>
-    </section>
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="project-card">
-            <h3>Exercism Bash Assignments</h3>
-            <p>
-                Worked on beginner-friendly Bash exercises involving code
-                inspection, documentation, debugging, testing, and Git/GitHub
-                collaboration.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>Smart India Hackathon (SIH)</h3>
-            <p>
-                Contributed to a team project focused on identifying hazard
-                red zones and planning relocation solutions through research
-                and presentation.
-            </p>
-        </div>
-    </section>
-
-
-    <section id="resume" class="section">
-        <h2>My Resume</h2>
-        <p>Want to know more about my education, skills and experience?</p>
-        <a href="Bristi_Kumari_Resume.pdf"
-           class="btn"
-           target="_blank"
-           rel="noopener">
-            View Resume
+      <!-- Header Right Actions -->
+      <div class="header-actions">
+        <a class="btn btn-nav" href="#resume">
+          <span>Resume</span>
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+          </svg>
         </a>
+
+        <!-- Pure-HTML/CSS Mobile Menu using native <details> element -->
+        <details class="mobile-nav">
+          <summary class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+            <span class="hamburger" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </summary>
+          <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#journey">Learning Journey</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =====================================================================
+         HERO SECTION
+         Editorial asymmetric layout with status badge, display typography,
+         two primary CTAs, and a pure-CSS 3D orbital wireframe prism.
+         ===================================================================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <!-- Status indicator -->
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE (AI/ML) &middot; Open to Learning</span>
+          </div>
+
+          <!-- Hero Name & Editorial Tagline -->
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-name">Brishti Kumari<br />Pandit</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Building my way into the world of technology, <span class="text-accent">one project at a time.</span>
+          </p>
+
+          <p class="hero-description">
+            Computer Science &amp; Engineering student specializing in AI &amp; ML at
+            Newton School of Technology. Focused on building strong foundations across
+            programming, clean web interfaces, Git collaboration, and thoughtful problem-solving.
+          </p>
+
+          <!-- Primary Hero CTAs -->
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore My Work</span>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" />
+              </svg>
+            </a>
+            <!-- Same-origin PDF link enables native file download on Vercel & locally -->
+            <a
+              class="btn btn-secondary"
+              href="./Bristi_Kumari_Resume.pdf"
+              download="Bristi_Kumari_Resume.pdf"
+            >
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 2.5v7.75M5 7.5l3 3 3-3M2.5 12.5h11" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <!-- Minimal Factual Location & Institution Line -->
+          <dl class="hero-meta">
+            <div>
+              <dt>Institution</dt>
+              <dd>Newton School of Technology</dd>
+            </div>
+            <div>
+              <dt>Specialization</dt>
+              <dd>B.Tech CSE &middot; AI &amp; ML</dd>
+            </div>
+            <div>
+              <dt>Base</dt>
+              <dd>Bengaluru, Karnataka</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Pure-CSS 3D-Inspired Abstract Orbital Sculpture -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="sculpture-stage">
+            <div class="sculpture-halo"></div>
+
+            <!-- Crosshair architectural guides -->
+            <div class="axis-line axis-line--h"></div>
+            <div class="axis-line axis-line--v"></div>
+
+            <!-- 3D nested rings & wireframe prism -->
+            <div class="orbital-scene">
+              <div class="orbit orbit--outer"></div>
+              <div class="orbit orbit--mid"></div>
+              <div class="orbit orbit--inner"></div>
+              <div class="orbit orbit--equator"></div>
+
+              <div class="prism">
+                <div class="prism-face prism-face--front"></div>
+                <div class="prism-face prism-face--back"></div>
+                <div class="prism-face prism-face--right"></div>
+                <div class="prism-face prism-face--left"></div>
+                <div class="prism-face prism-face--top"></div>
+                <div class="prism-face prism-face--bottom"></div>
+              </div>
+
+              <div class="core-glow"></div>
+            </div>
+
+            <!-- Subtle factual corner annotations -->
+            <span class="coord-tag coord-tag--tl">CSE // AI &amp; ML</span>
+            <span class="coord-tag coord-tag--tr">HTML &middot; CSS</span>
+            <span class="coord-tag coord-tag--bl">BLR &middot; IN</span>
+            <span class="coord-tag coord-tag--br">GIT &middot; PY &middot; SQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <div class="container hero-scroll-row">
+        <a class="scroll-indicator" href="#about" aria-label="Scroll to About Me section">
+          <span class="scroll-track" aria-hidden="true">
+            <span class="scroll-thumb"></span>
+          </span>
+          <span class="scroll-label">Scroll to explore</span>
+        </a>
+        <span class="hero-edition">Portfolio &middot; Pure HTML &amp; CSS</span>
+      </div>
     </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: <a href="mailto:bristikumari2007@gmail.com">bristikumari2007@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/bristikumari2007">Visit my GitHub</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/bristi-kumari-5662592a5/">Visit my LinkedIn</a></p>
-        <p>Location: Bengaluru, Karnataka</p>
+    <!-- =====================================================================
+         01 / ABOUT ME
+         Authentic introduction — no exaggerated claims or fake metrics.
+         ===================================================================== -->
+    <section class="section reveal" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01</span>
+          <span class="section-eyebrow">About Me</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-lead">
+            <h2 class="section-title" id="about-title">
+              Curious by default. Learning by building.
+            </h2>
+            <p class="about-quote">
+              Great engineering starts with understanding fundamentals deeply — writing
+              clear code, asking better questions, and improving a little every single day.
+            </p>
+          </div>
+
+          <div class="about-body">
+            <p>
+              I am a first-year <strong>B.Tech Computer Science and Engineering</strong> student
+              specializing in <strong>Artificial Intelligence &amp; Machine Learning</strong> at
+              <strong>Newton School of Technology</strong> in Bengaluru, India.
+            </p>
+            <p>
+              Right now, I am focused on building a solid foundation in programming, computer
+              science fundamentals, web development with HTML and CSS, and collaborative
+              version control with Git and GitHub. Every assignment, hackathon, and side build
+              is a chance to turn abstract concepts into something concrete and useful.
+            </p>
+
+            <!-- Compact authentic principles list -->
+            <ul class="principles-list">
+              <li>
+                <span class="principle-key">Curiosity</span>
+                <span class="principle-val">Exploring how software systems, web interfaces, and AI/ML models work beneath the surface.</span>
+              </li>
+              <li>
+                <span class="principle-key">Hands-on learning</span>
+                <span class="principle-val">Practicing through coursework, debugging exercises, documentation, and real deployments.</span>
+              </li>
+              <li>
+                <span class="principle-key">Problem-solving</span>
+                <span class="principle-val">Approaching unfamiliar challenges methodically, breaking them into clear, testable steps.</span>
+              </li>
+              <li>
+                <span class="principle-key">Continuous growth</span>
+                <span class="principle-val">Valuing honest progress, clean fundamentals, and meaningful solutions over shortcuts.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 Brishti Kumari. All rights reserved.</p>
-    </footer>
+    <!-- =====================================================================
+         02 / TECHNICAL SKILLS
+         Clear visual distinction between Working Knowledge and Currently Exploring.
+         No invented proficiency percentages.
+         ===================================================================== -->
+    <section class="section reveal" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02</span>
+          <span class="section-eyebrow">Technical Skills</span>
+        </div>
 
+        <div class="section-intro-row">
+          <h2 class="section-title" id="skills-title">
+            Tools I work with &amp; topics I am exploring.
+          </h2>
+          <div class="skill-legend" aria-label="Skill tier legend">
+            <span class="legend-item">
+              <span class="legend-dot legend-dot--solid" aria-hidden="true"></span>
+              Working Knowledge
+            </span>
+            <span class="legend-item">
+              <span class="legend-dot legend-dot--ring" aria-hidden="true"></span>
+              Currently Exploring
+            </span>
+          </div>
+        </div>
+
+        <!-- Tier 1: Core Working Knowledge -->
+        <div class="skills-grid">
+          <!-- Category: Programming -->
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-lg" viewBox="0 0 24 24">
+                  <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
+                </svg>
+              </div>
+              <span class="tier-badge tier-badge--core">Foundation</span>
+            </div>
+            <h3 class="skill-category">Programming</h3>
+            <p class="skill-summary">Core languages for problem-solving, scripting, and working with structured data.</p>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Python</span>
+                <span class="skill-note">Core language</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">SQL</span>
+                <span class="skill-note">Queries &amp; data</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category: Web Development -->
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-lg" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M3 9h18M8 14h4M8 17h8" />
+                </svg>
+              </div>
+              <span class="tier-badge tier-badge--core">Foundation</span>
+            </div>
+            <h3 class="skill-category">Web Development</h3>
+            <p class="skill-summary">Building semantic, responsive, accessible layouts with modern standards.</p>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">HTML</span>
+                <span class="skill-note">Semantic markup</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">CSS</span>
+                <span class="skill-note">Layout &amp; styling</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category: Developer Tools -->
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-lg" viewBox="0 0 24 24">
+                  <circle cx="6" cy="6" r="2.5" />
+                  <circle cx="18" cy="6" r="2.5" />
+                  <circle cx="6" cy="18" r="2.5" />
+                  <path d="M6 8.5v7M18 8.5c0 4-4 4-9.5 7.5" />
+                </svg>
+              </div>
+              <span class="tier-badge tier-badge--core">Workflow</span>
+            </div>
+            <h3 class="skill-category">Developer Tools</h3>
+            <p class="skill-summary">Everyday environment for writing, tracking, collaborating, and shipping code.</p>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Git</span>
+                <span class="skill-note">Version control</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">GitHub</span>
+                <span class="skill-note">Collaboration</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">VS Code</span>
+                <span class="skill-note">Code editor</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Tier 2: Currently Exploring (Visually distinct dashed hairline container) -->
+        <article class="exploring-panel" aria-labelledby="exploring-title">
+          <div class="exploring-header">
+            <div>
+              <span class="tier-badge tier-badge--learning">
+                <span class="legend-dot legend-dot--ring" aria-hidden="true"></span>
+                Currently Exploring
+              </span>
+              <h3 class="exploring-title" id="exploring-title">Active Learning Track</h3>
+            </div>
+            <p class="exploring-note">
+              Foundations I am actively studying right now alongside my first-year coursework —
+              not listed as mastered skills.
+            </p>
+          </div>
+
+          <ul class="exploring-list">
+            <li class="exploring-item">
+              <span class="exploring-num">01</span>
+              <div>
+                <strong>Artificial Intelligence</strong>
+                <span>Core concepts, problem framing, and real-world applications</span>
+              </div>
+            </li>
+            <li class="exploring-item">
+              <span class="exploring-num">02</span>
+              <div>
+                <strong>Machine Learning</strong>
+                <span>Learning how models identify patterns from data</span>
+              </div>
+            </li>
+            <li class="exploring-item">
+              <span class="exploring-num">03</span>
+              <div>
+                <strong>Data Structures &amp; Algorithms</strong>
+                <span>Building structured, efficient problem-solving habits</span>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         03 / PROJECTS
+         Authentic showcases only. Every active link points to a verified URL.
+         Project 04 is an intentional, clearly labeled template slot for future work.
+         ===================================================================== -->
+    <section class="section reveal" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03</span>
+          <span class="section-eyebrow">Projects</span>
+        </div>
+
+        <div class="section-intro-row">
+          <h2 class="section-title" id="projects-title">
+            Selected work &amp; hands-on builds.
+          </h2>
+          <p class="section-aside">
+            Real academic, hackathon, and personal projects — with room built in to add
+            upcoming builds as I grow.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01: Smart India Hackathon (SIH) -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-num">PROJECT / 01</span>
+              <span class="project-kind">Hackathon &middot; Team</span>
+            </div>
+
+            <h3 class="project-title">Smart India Hackathon (SIH)</h3>
+            <p class="project-desc">
+              Contributed to a team project focused on identifying hazard red zones and
+              planning practical relocation solutions through structured research and presentation.
+            </p>
+
+            <dl class="project-details">
+              <div>
+                <dt>Problem it solves</dt>
+                <dd>Mapping out hazard-prone red zones and organizing clear relocation planning concepts.</dd>
+              </div>
+              <div>
+                <dt>My contribution</dt>
+                <dd>Supported the team with research and presentation work for the proposed solution.</dd>
+              </div>
+            </dl>
+
+            <ul class="tag-list" aria-label="Areas involved">
+              <li>Research</li>
+              <li>Presentation</li>
+              <li>Team Collaboration</li>
+            </ul>
+
+            <div class="project-footer">
+              <span class="link-unavailable">
+                Research &amp; presentation project &mdash; no public repository yet
+              </span>
+            </div>
+          </article>
+
+          <!-- Project 02: Exercism Bash Assignments -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-num">PROJECT / 02</span>
+              <span class="project-kind">Assignments &middot; CLI</span>
+            </div>
+
+            <h3 class="project-title">Exercism Bash Assignments</h3>
+            <p class="project-desc">
+              Completed beginner-friendly Bash exercises centered on reading existing code,
+              writing clear documentation, debugging, testing, and collaborating through Git and GitHub.
+            </p>
+
+            <dl class="project-details">
+              <div>
+                <dt>Problem it solves</dt>
+                <dd>Builds fluency in understanding, verifying, and documenting shell scripts with clean version control.</dd>
+              </div>
+              <div>
+                <dt>My contribution</dt>
+                <dd>Code inspection, documentation, debugging, testing, and Git/GitHub workflow practice.</dd>
+              </div>
+            </dl>
+
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Bash</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+
+            <div class="project-footer">
+              <a
+                class="project-link"
+                href="https://github.com/bristikumari2007"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>GitHub Profile</span>
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 03: Personal Portfolio Website -->
+          <article class="project-card project-card--featured">
+            <div class="project-top">
+              <span class="project-num">PROJECT / 03</span>
+              <span class="project-kind">Web &middot; Live</span>
+            </div>
+
+            <h3 class="project-title">Personal Portfolio Website</h3>
+            <p class="project-desc">
+              A clean, responsive developer portfolio built strictly with semantic HTML and CSS
+              to present my background, skills, projects, education, and resume on the web.
+            </p>
+
+            <dl class="project-details">
+              <div>
+                <dt>Problem it solves</dt>
+                <dd>Brings my work, technical foundations, and resume together in one fast, accessible destination.</dd>
+              </div>
+              <div>
+                <dt>My contribution</dt>
+                <dd>Structure, styling, responsive layout, Git/GitHub version control, and Vercel deployment.</dd>
+              </div>
+            </dl>
+
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Vercel</li>
+            </ul>
+
+            <div class="project-footer">
+              <a
+                class="project-link"
+                href="https://github.com/bristikumari2007/my-portfolio-main"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>GitHub Repo</span>
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+                </svg>
+              </a>
+              <a
+                class="project-link project-link--accent"
+                href="https://bristi-portfolio-two.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Live Demo</span>
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- =================================================================
+               PROJECT 04: PLACEHOLDER SLOT FOR FUTURE WORK
+               Duplicate the structure of Project 03 above whenever you finish
+               a new project, then fill in your title, problem, contribution,
+               tech tags, and verified GitHub/Live URLs.
+               ================================================================= -->
+          <article class="project-card project-card--slot">
+            <div class="project-top">
+              <span class="project-num">PROJECT / 04</span>
+              <span class="project-kind">Open Slot</span>
+            </div>
+
+            <div class="slot-body">
+              <div class="slot-mark" aria-hidden="true">+</div>
+              <h3 class="project-title slot-title">Next Project Coming Soon</h3>
+              <p class="project-desc">
+                Reserved space for an upcoming build in software engineering, Python/SQL,
+                or AI &amp; Machine Learning as I keep learning and shipping.
+              </p>
+              <span class="slot-hint">Upcoming build &mdash; updated as new projects ship</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         04 / EDUCATION
+         Clean vertical architectural timeline.
+         ===================================================================== -->
+    <section class="section reveal" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04</span>
+          <span class="section-eyebrow">Education</span>
+        </div>
+
+        <h2 class="section-title" id="education-title">Academic foundation.</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item timeline-item--current">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-status">Current &middot; First Year</span>
+              <span class="timeline-location">Bengaluru, Karnataka, India</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">B.Tech &mdash; Computer Science and Engineering</h3>
+              <p class="timeline-org">Newton School of Technology</p>
+              <p class="timeline-spec">Specialization: Artificial Intelligence &amp; Machine Learning (AI/ML)</p>
+              <p class="timeline-desc">
+                Currently building core computer science fundamentals across programming,
+                SQL, web development (HTML &amp; CSS), Git/GitHub collaboration, and early
+                AI/ML concepts through coursework and hands-on practice.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-item--future">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot timeline-dot--outline"></span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-status">Ahead</span>
+              <span class="timeline-location">Ongoing Progression</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Deeper CS, DSA &amp; AI/ML Exploration</h3>
+              <p class="timeline-desc">
+                Continuing to strengthen Data Structures &amp; Algorithms, software development
+                practices, and foundational Machine Learning as I move into future semesters.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         05 / LEARNING JOURNEY
+         Replaces invented job experience with authentic hands-on progress.
+         ===================================================================== -->
+    <section class="section reveal" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">05</span>
+          <span class="section-eyebrow">Learning Journey</span>
+        </div>
+
+        <div class="section-intro-row">
+          <h2 class="section-title" id="journey-title">
+            Hands-on progress instead of inflated titles.
+          </h2>
+          <p class="section-aside">
+            As a first-year student, my strongest experience comes from deliberate practice,
+            technical assignments, hackathons, and shipping real fundamentals.
+          </p>
+        </div>
+
+        <ol class="journey-list">
+          <li class="journey-row">
+            <span class="journey-index">01</span>
+            <h3 class="journey-title">Web Development with HTML &amp; CSS</h3>
+            <p class="journey-desc">
+              Learned semantic document structure, layout systems, responsive styling, and
+              accessibility by designing, coding, and deploying my personal portfolio on Vercel.
+            </p>
+            <span class="journey-tag">Shipped</span>
+          </li>
+
+          <li class="journey-row">
+            <span class="journey-index">02</span>
+            <h3 class="journey-title">Git &amp; GitHub Collaboration</h3>
+            <p class="journey-desc">
+              Practiced tracking changes, managing repositories, documenting code, and
+              maintaining clean project history across coursework and personal builds.
+            </p>
+            <span class="journey-tag">Active</span>
+          </li>
+
+          <li class="journey-row">
+            <span class="journey-index">03</span>
+            <h3 class="journey-title">Exercism Bash &amp; Core Programming Practice</h3>
+            <p class="journey-desc">
+              Worked through beginner-friendly Bash assignments involving code inspection,
+              documentation, debugging, and testing alongside ongoing Python and SQL study.
+            </p>
+            <span class="journey-tag">Practiced</span>
+          </li>
+
+          <li class="journey-row">
+            <span class="journey-index">04</span>
+            <h3 class="journey-title">Smart India Hackathon (SIH) Participation</h3>
+            <p class="journey-desc">
+              Collaborated in a team to research hazard red-zone identification and relocation
+              planning, contributing to structured problem framing and presentation.
+            </p>
+            <span class="journey-tag">Teamwork</span>
+          </li>
+
+          <li class="journey-row">
+            <span class="journey-index">05</span>
+            <h3 class="journey-title">Stepping into AI/ML &amp; DSA</h3>
+            <p class="journey-desc">
+              Actively exploring introductory Artificial Intelligence, Machine Learning, and
+              Data Structures &amp; Algorithms to prepare for deeper engineering challenges.
+            </p>
+            <span class="journey-tag journey-tag--learning">Exploring</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         06 / RESUME
+         Features both View Resume (new tab) and Download Resume actions,
+         paired with an editorial HTML/CSS document preview sheet.
+         ===================================================================== -->
+    <section class="section reveal" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">06</span>
+          <span class="section-eyebrow">Resume</span>
+        </div>
+
+        <div class="resume-panel">
+          <div class="resume-copy">
+            <h2 class="section-title" id="resume-title">
+              A concise overview of my skills, education, and work.
+            </h2>
+            <p class="resume-desc">
+              Looking for a quick PDF copy to share or review? Open my resume directly in a
+              new browser tab or download a copy below.
+            </p>
+
+            <!-- Local PDF served alongside index.html so View opens a tab and Download saves directly -->
+            <div class="resume-actions">
+              <a
+                class="btn btn-primary"
+                href="./Bristi_Kumari_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>View Resume</span>
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+                </svg>
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="./Bristi_Kumari_Resume.pdf"
+                download="Bristi_Kumari_Resume.pdf"
+              >
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M8 2.5v7.75M5 7.5l3 3 3-3M2.5 12.5h11" />
+                </svg>
+                <span>Download Resume</span>
+              </a>
+            </div>
+
+            <p class="resume-note">
+              Format: PDF &middot; File: <code>Bristi_Kumari_Resume.pdf</code>
+            </p>
+          </div>
+
+          <!-- Editorial visual preview sheet using verified details only -->
+          <div class="resume-preview" aria-hidden="true">
+            <div class="doc-sheet">
+              <div class="doc-bar">
+                <span class="doc-file">Bristi_Kumari_Resume.pdf</span>
+                <span class="doc-ext">PDF</span>
+              </div>
+              <div class="doc-head">
+                <div class="doc-name">Brishti Kumari Pandit</div>
+                <div class="doc-role">B.Tech CSE (AI/ML) &middot; Newton School of Technology</div>
+                <div class="doc-loc">Bengaluru, Karnataka &middot; bristikumari2007@gmail.com</div>
+              </div>
+              <div class="doc-divider"></div>
+              <div class="doc-block">
+                <span class="doc-label">Skills</span>
+                <p class="doc-text">HTML &middot; CSS &middot; Python &middot; SQL &middot; Git &middot; GitHub</p>
+              </div>
+              <div class="doc-block">
+                <span class="doc-label">Projects</span>
+                <p class="doc-text">Exercism Bash Assignments &middot; Smart India Hackathon (SIH)</p>
+              </div>
+              <div class="doc-block">
+                <span class="doc-label">Education</span>
+                <p class="doc-text">B.Tech Computer Science &amp; Engineering (AI/ML)</p>
+              </div>
+              <div class="doc-skeleton">
+                <span></span>
+                <span class="short"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         07 / CONTACT
+         Direct verified links only. Optional Instagram markup commented below.
+         ===================================================================== -->
+    <section class="section section--contact reveal" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">07</span>
+          <span class="section-eyebrow">Contact</span>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-hero">
+            <h2 class="contact-title" id="contact-title">
+              Have an idea? <span class="text-accent">Let&rsquo;s build something meaningful.</span>
+            </h2>
+            <p class="contact-desc">
+              Always glad to connect with fellow students, developers, mentors, and teams
+              about learning opportunities, feedback on my work, or interesting ideas.
+            </p>
+            <a class="btn btn-primary btn-lg" href="mailto:bristikumari2007@gmail.com">
+              <span>Send an Email</span>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M2.5 4h11v8h-11zM2.5 4.5l5.5 4 5.5-4" />
+              </svg>
+            </a>
+          </div>
+
+          <ul class="contact-list">
+            <li>
+              <a class="contact-row" href="mailto:bristikumari2007@gmail.com">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">bristikumari2007@gmail.com</span>
+                <svg class="icon contact-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M2.5 4h11v8h-11zM2.5 4.5l5.5 4 5.5-4" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                class="contact-row"
+                href="https://github.com/bristikumari2007"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/bristikumari2007</span>
+                <svg class="icon contact-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                class="contact-row"
+                href="https://www.linkedin.com/in/bristi-kumari-5662592a5"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/bristi-kumari-5662592a5</span>
+                <svg class="icon contact-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+                </svg>
+              </a>
+            </li>
+            <li class="contact-row contact-row--static">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Bengaluru, Karnataka, India</span>
+            </li>
+
+            <!-- Optional Instagram link — uncomment and replace YOUR_HANDLE to enable
+            <li>
+              <a
+                class="contact-row"
+                href="https://www.instagram.com/YOUR_HANDLE"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">Instagram</span>
+                <span class="contact-value">@YOUR_HANDLE</span>
+                <svg class="icon contact-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" />
+                </svg>
+              </a>
+            </li>
+            -->
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <span class="brand-mark" aria-hidden="true">BK<span class="brand-dot">.</span></span>
+            <span class="brand-name">Brishti Kumari Pandit</span>
+          </a>
+          <p class="footer-note">
+            First-year B.Tech CSE (AI/ML) student at Newton School of Technology, Bengaluru.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <span class="footer-heading">Navigation</span>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#journey">Learning Journey</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-social">
+          <span class="footer-heading">Connect</span>
+          <ul>
+            <li><a href="mailto:bristikumari2007@gmail.com">Email</a></li>
+            <li>
+              <a
+                href="https://github.com/bristikumari2007"
+                target="_blank"
+                rel="noopener noreferrer"
+              >GitHub</a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/bristi-kumari-5662592a5"
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn</a>
+            </li>
+            <li>
+              <a
+                href="./Bristi_Kumari_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Resume PDF</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Brishti Kumari Pandit. All rights reserved.</p>
+        <p class="footer-closing">Designed &amp; built with HTML and CSS &mdash; kept simple, fast, and intentional.</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
